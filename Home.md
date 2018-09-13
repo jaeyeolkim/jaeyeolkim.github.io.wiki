@@ -1,4 +1,4 @@
-# Welcome to the jaeyeolkim.github.io wiki!
+# jaeyeolkim.github.io wiki!
 ## java
 * [static-import](static-import)
 * [generic-method](generic-method)
