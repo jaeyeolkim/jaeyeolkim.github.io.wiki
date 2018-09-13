@@ -6,7 +6,7 @@
 * [java7-try-with-resources](java7-try-with-resources)
 
 ## spring boot
-* [springboot-ch01](spring boot)
+* [springboot-ch01](springboot-ch01)
 
 ## mybatis
 * [mybatis 룰과 사용시 발생 가능한 오류 대응](mybatis)
