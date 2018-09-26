@@ -4,6 +4,7 @@
 * [generic-method](generic-method)
 * [java7-generic-diamond](java7-generic-diamond)
 * [java7-try-with-resources](java7-try-with-resources)
+* [java8-functional-interface](java8-functional-interface)
 
 ## spring boot
 * [springboot-ch01](springboot-ch01)
