@@ -1,5 +1,5 @@
 ## Consumer functional interface example
-
+* Consumer 의 특징은 리턴값이 없는 accept() 메소드를 가지고 있다.
 ```java
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
