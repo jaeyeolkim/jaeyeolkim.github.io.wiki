@@ -10,6 +10,7 @@
   * [Function](java8-functional-interface-function)
   * [Operator](java8-functional-interface-operator)
   * [Predicate](java8-functional-interface-predicate)
+* [java8-stream](java8-stream)
 
 ## spring boot
 * [springboot-ch01](springboot-ch01)
