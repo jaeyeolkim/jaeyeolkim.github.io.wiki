@@ -1,0 +1,1 @@
+## Supplier functional interface example
