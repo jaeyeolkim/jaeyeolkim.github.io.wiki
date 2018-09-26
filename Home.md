@@ -5,7 +5,7 @@
 * [java7-generic-diamond](java7-generic-diamond)
 * [java7-try-with-resources](java7-try-with-resources)
 * [java8-functional-interface](java8-functional-interface)
-  * [Consumer](Consumer)
+  * [Consumer](java8-functional-interface/Consumer)
 
 ## spring boot
 * [springboot-ch01](springboot-ch01)
