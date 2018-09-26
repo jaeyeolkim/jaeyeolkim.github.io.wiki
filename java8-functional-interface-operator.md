@@ -1,0 +1,1 @@
+## Operator functional interface example
