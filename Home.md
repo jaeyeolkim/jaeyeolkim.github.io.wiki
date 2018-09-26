@@ -6,6 +6,10 @@
 * [java7-try-with-resources](java7-try-with-resources)
 * [java8-functional-interface](java8-functional-interface)
   * [Consumer](java8-functional-interface-consumer)
+  * [Supplier](java8-functional-interface-supplier)
+  * [Function](java8-functional-interface-function)
+  * [Operator](java8-functional-interface-operator)
+  * [Predicate](java8-functional-interface-predicate)
 
 ## spring boot
 * [springboot-ch01](springboot-ch01)
