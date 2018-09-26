@@ -1,0 +1,1 @@
+## Predicate functional interface example
