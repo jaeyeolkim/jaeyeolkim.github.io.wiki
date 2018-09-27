@@ -19,8 +19,8 @@
 * [springboot-ch03-02](springboot-ch03-02)
 
 ## 정규표현식
-* [정규표현식 요약](../../blob/master/regex/regex-summary.md)
-* [사용했던 유용한 표현식 모음](../../blob/master/regex/regex-useful.md)
+* [정규표현식 요약](../blob/master/regex/regex-summary.md)
+* [사용했던 유용한 표현식 모음](../blob/master/regex/regex-useful.md)
 
 ## mybatis
 * [mybatis 룰과 사용시 발생 가능한 오류 대응](mybatis)
