@@ -11,7 +11,7 @@
   * [Operator](java8-functional-interface-operator)
   * [Predicate](java8-functional-interface-predicate)
 * [java8-stream](java8-stream)
-  * [parallelStream](../java/parallelStream.md)
+  * [parallelStream](../blob/master/java/parallelStream.md)
 
 ## spring boot
 * [springboot-ch01](springboot-ch01)
