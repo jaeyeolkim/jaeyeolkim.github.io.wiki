@@ -11,7 +11,8 @@
   * [Operator](java8-functional-interface-operator)
   * [Predicate](java8-functional-interface-predicate)
 * [java8-stream](java8-stream)
-  * [1. 스트림의 특징](../blob/master/java8/1.스트림-특징.md)
+  * [1. 스트림의 특징](../blob/master/java8/1.스트림의_특징.md)
+  * [2. 스트림의 종류](../blob/master/java8/2.스트림의_종류(스트림얻기).md)
 
 ## spring boot
 * [springboot-ch01](springboot-ch01)
