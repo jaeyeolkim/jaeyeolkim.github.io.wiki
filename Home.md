@@ -11,7 +11,7 @@
   * [Operator](java8-functional-interface-operator)
   * [Predicate](java8-functional-interface-predicate)
 * [java8-stream](java8-stream)
-  * [parallelStream](../blob/master/java/parallelStream.md)
+  * [parallelStream](jaeyeolkim.github.io/java8/1. 스트림의 특징.md)
 
 ## spring boot
 * [springboot-ch01](springboot-ch01)
