@@ -26,3 +26,6 @@
 
 ## mybatis
 * [mybatis 룰과 사용시 발생 가능한 오류 대응](mybatis)
+
+## Error 처리
+* [java.lang.UnsupportedClassVersionError: javax/annotation/ManagedBean : Unsupported major.minor version 52.0](javax.annotation-api-version)
