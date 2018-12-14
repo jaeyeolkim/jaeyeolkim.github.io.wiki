@@ -64,7 +64,8 @@ paramMap.remove("START_DATE");
 
 
 > ### selectKey 에는 order="BEFORE" 선언하여 selectKey 가 먼저 실행되도록 하자
-미선언시 insert 후에 selectKey가 생성된다.
+미선언시 insert 후에 selectKey가 생성된다.<br/>
+map(vo)을 파라미터로 넘겼을 경우 map(vo)에 selectKey 결과가 담긴다.
 ```xml
 <selectKey ... order="BEFORE">
 ```
