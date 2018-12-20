@@ -14,6 +14,9 @@
   * [1. 스트림의 특징](../blob/master/java8/1.스트림의_특징.md)
   * [2. 스트림의 종류](../blob/master/java8/2.스트림의_종류(스트림얻기).md)
 
+## spring
+* [spring favicon 설정](../blob/master/spring/favicon.md)
+
 ## spring boot
 * [springboot-ch01](springboot-ch01)
 * [springboot-ch02](springboot-ch02)
